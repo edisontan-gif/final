@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Minesweeper Gallery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1 class="logo">Minesweeper World</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a class="active" href="gallery.html">Gallery</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section class="info-section">
+      <h2>Minesweeper Boards</h2>
+      <p>Explore different Minesweeper layouts.</p>
+    </section>
+
+    <section class="gallery">
+
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE3N7gAcSaB2idN2SdV2ok4EnsiDK5tMgj2g&s">
+        <h3>Beginner Board</h3>
+        <p>9×9 grid with 10 mines.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXsSJdGOJa-3qIH46dOvOa28gPSDVDrPBnEw&s">
+        <h3>Expert Board</h3>
+        <p>30×16 grid with 99 mines.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.igdb.com/igdb/image/upload/t_cover_big_2x/co7mis.jpg">
+        <h3>Classic Icon</h3>
+        <p>The original Windows Minesweeper icon.</p>
+      </div>
+
+    </section>
+
+    <section class="form-section">
+      <h2>Share Your Best Time</h2>
+
+      <form>
+        <label>Name</label>
+        <input type="text">
+
+        <label>Difficulty</label>
+        <select>
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Expert</option>
+        </select>
+
+        <label>Best Time (seconds)</label>
+        <input type="number">
+
+        <label>Message</label>
+        <textarea rows="4"></textarea>
+
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </section>
+
+  </main>
+
+
+</body>
+</html>
